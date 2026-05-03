@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <meta name="description" content="Collins Medical Practice - Select your primary symptoms">
+    <meta name="theme-color" content="#0891b2">
+    <title>Collins Medical Practice | Select Your Symptoms</title>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="css/symptoms.css">
+</head>
+
+<body>
+
+    <div class="app-wrapper">
+        <div class="main-container">
+
+            <header class="header-section">
+                <div class="brand-container">
+                    <div class="logo">
+                        <div class="logo-icon">
+                            <i class="fas fa-notes-medical"></i>
+                        </div>
+                        <div class="logo-text">
+                            <h1>Collins Medical Practice</h1>
+                            <p><i class="fas fa-stethoscope"></i> Symptom Assessment System</p>
+                        </div>
+                    </div>
+                    <div class="patient-summary" id="patientSummary">
+                        <span><i class="fas fa-venus-mars"></i> <span id="displaySex">-</span></span>
+                        <span><i class="fas fa-birthday-cake"></i> <span id="displayAge">-</span> years</span>
+                        <span><i class="fas fa-map-marker-alt"></i> <span id="displayLocation">-</span></span>
+                        <span><i class="fas fa-calendar"></i> <span id="displayDuration">-</span></span>
+                    </div>
+                </div>
+
+                <div class="progress-tracker">
+                    <div class="steps-container">
+                        <div class="step-item">
+                            <div class="step-circle completed"><span>1</span></div>
+                            <div class="step-label">Visit Type</div>
+                        </div>
+                        <div class="step-line filled"></div>
+                        <div class="step-item">
+                            <div class="step-circle completed"><span>2</span></div>
+                            <div class="step-label">Body Map</div>
+                        </div>
+                        <div class="step-line filled"></div>
+                        <div class="step-item">
+                            <div class="step-circle active"><span>3</span></div>
+                            <div class="step-label">Symptoms</div>
+                        </div>
+                        <div class="step-line"></div>
+                        <div class="step-item">
+                            <div class="step-circle"><span>4</span></div>
+                            <div class="step-label">Emergency</div>
+                        </div>
+                        <div class="step-line"></div>
+                        <div class="step-item">
+                            <div class="step-circle"><span>5</span></div>
+                            <div class="step-label">Complete</div>
+                        </div>
+                    </div>
+                    <div class="tracker-title">
+                        <i class="fas fa-list-ul"></i> Step 3 of 5: Select your primary symptoms
+                    </div>
+                </div>
+            </header>
+
+            <main class="content-section">
+                <div class="symptoms-container">
+
+                    <div class="symptom-section animate-fadeUp">
+                        <div class="section-header">
+                            <div class="section-icon">
+                                <i class="fas fa-map-pin"></i>
+                            </div>
+                            <h2>Symptoms in <span id="locationName">selected location</span></h2>
+                            <p><span class="badge" id="symptomCount1">0</span> selected</p>
+                        </div>
+                        <div class="symptoms-grid" id="localSymptomsGrid">
+                        </div>
+                    </div>
+
+
+                    <div class="symptom-section animate-fadeUp">
+                        <div class="section-header">
+                            <div class="section-icon">
+                                <i class="fas fa-heartbeat"></i>
+                            </div>
+                            <h2>General Symptoms</h2>
+                            <p><span class="badge" id="symptomCount2">0</span> selected</p>
+                        </div>
+                        <div class="symptoms-grid" id="generalSymptomsGrid">
+                        </div>
+                    </div>
+
+                    <div class="symptom-section animate-fadeUp">
+                        <div class="section-header">
+                            <div class="section-icon">
+                                <i class="fas fa-exchange-alt"></i>
+                            </div>
+                            <h2>Symptoms in a Different Location</h2>
+                            <p><span class="badge" id="symptomCount3">0</span> selected</p>
+                        </div>
+                        <div class="symptoms-grid" id="differentSymptomsGrid">
+
+                        </div>
+                    </div>
+
+                    <div class="selected-summary" id="selectedSummary">
+                        <h4><i class="fas fa-check-circle"></i> Selected Symptoms (<span
+                                id="totalSelectedCount">0</span>)</h4>
+                        <div class="selected-tags" id="selectedTagsContainer">
+                            <span style="color: var(--gray-500);">No symptoms selected yet</span>
+                        </div>
+                        <button class="clear-all-btn" id="clearAllBtn">
+                            <i class="fas fa-trash-alt"></i> Clear All
+                        </button>
+                    </div>
+
+                </div>
+
+                <div class="button-container">
+                    <button class="btn btn-secondary" id="prevBtn">
+                        <i class="fas fa-arrow-left"></i> Previous
+                    </button>
+                    <button class="btn btn-primary" id="nextBtn" disabled>
+                        Next <i class="fas fa-arrow-right"></i>
+                    </button>
+                </div>
+            </main>
+
+            <footer class="footer-section">
+                <div class="footer-links">
+                    <a href="#"><i class="fas fa-file-contract"></i> Terms of Use</a>
+                    <a href="#"><i class="fas fa-lock"></i> Privacy Policy</a>
+                    <a href="#"><i class="fas fa-universal-access"></i> Accessibility Statement</a>
+                </div>
+                <div class="copyright">
+                    <p>© 2026 Collins Medical Practice. All rights reserved. | Symptom Assessment System</p>
+                    <p style="margin-top: 6px;">© 2026 Klinik Healthcare Solutions UK Ltd</p>
+                </div>
+            </footer>
+        </div>
+    </div>
+
+
+    <div class="loading-overlay" id="loadingOverlay">
+        <div class="spinner"></div>
+    </div>
+    <script src="js/symptoms.js"></script>
+</body>
+
+</html>

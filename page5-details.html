@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <meta name="description" content="Collins Medical Practice - Describe your symptoms in detail">
+    <meta name="theme-color" content="#0891b2">
+    <title>Collins Medical Practice | Describe Your Symptoms</title>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="css/details.css">
+</head>
+
+<body>
+
+    <div class="app-wrapper">
+        <div class="main-container">
+
+            <header class="header-section">
+                <div class="brand-container">
+                    <div class="logo">
+                        <div class="logo-icon">
+                            <i class="fas fa-pen-alt"></i>
+                        </div>
+                        <div class="logo-text">
+                            <h1>Collins Medical Practice</h1>
+                            <p><i class="fas fa-stethoscope"></i> Detailed Symptom Assessment</p>
+                        </div>
+                    </div>
+                    <div class="step-info">
+                        <i class="fas fa-info-circle"></i> Final clinical step
+                    </div>
+                </div>
+
+                <div class="progress-tracker">
+                    <div class="steps-container">
+                        <div class="step-item">
+                            <div class="step-circle completed"><span>1</span></div>
+                            <div class="step-label">Visit Type</div>
+                        </div>
+                        <div class="step-line filled"></div>
+                        <div class="step-item">
+                            <div class="step-circle completed"><span>2</span></div>
+                            <div class="step-label">Body Map</div>
+                        </div>
+                        <div class="step-line filled"></div>
+                        <div class="step-item">
+                            <div class="step-circle completed"><span>3</span></div>
+                            <div class="step-label">Symptoms</div>
+                        </div>
+                        <div class="step-line filled"></div>
+                        <div class="step-item">
+                            <div class="step-circle completed"><span>4</span></div>
+                            <div class="step-label">Emergency</div>
+                        </div>
+                        <div class="step-line filled"></div>
+                        <div class="step-item">
+                            <div class="step-circle active"><span>5</span></div>
+                            <div class="step-label">Details</div>
+                        </div>
+                    </div>
+                    <div class="tracker-title">
+                        <i class="fas fa-edit"></i> Step 5 of 5: Describe your symptoms in detail
+                    </div>
+                </div>
+            </header>
+
+            <main class="content-section">
+                <div class="form-card animate-fadeUp">
+                    <div class="form-header">
+                        <h2>
+                            <i class="fas fa-stethoscope"></i>
+                            Describe the symptoms in more detail
+                        </h2>
+                        <p>Your detailed description helps our clinical team understand your condition better and
+                            provide appropriate care.</p>
+                    </div>
+
+                    <div class="form-body">
+
+                        <div class="question-box">
+                            <h3><i class="fas fa-question-circle"></i> Please describe your symptom in detail:</h3>
+                            <p>• When did it begin?<br>
+                                • How and in what situation did it manifest?<br>
+                                • Has the symptom changed since it began? If so, how?<br>
+                                • What makes it better or worse?<br>
+                                • Have you had this symptom before?</p>
+                        </div>
+
+                        <div class="textarea-container">
+                            <label><i class="fas fa-align-left"></i> Symptom Description <span
+                                    class="required-star">*</span></label>
+                            <textarea id="symptomDetails" class="symptom-textarea"
+                                placeholder="Example: The pain started 3 days ago in my lower abdomen. It began as a dull ache after lunch, but has become sharper and more constant. The pain is worse when I move or cough, and feels slightly better when I lie still. I've never experienced anything like this before..."
+                                maxlength="5000"></textarea>
+                            <div class="char-counter" id="charCounter">
+                                <i class="fas fa-keyboard"></i> 0 / 5000 characters
+                            </div>
+                        </div>
+
+                        <div class="ai-suggestions" id="aiSuggestions" style="display: none;">
+                            <h4><i class="fas fa-robot"></i> AI Smart Suggestions</h4>
+                            <div class="suggestion-buttons" id="suggestionButtons"></div>
+                        </div>
+
+                        <div class="symptom-summary" id="symptomSummary">
+                            <h4><i class="fas fa-list-ul"></i> Your selected symptoms:</h4>
+                            <div class="symptom-tags" id="symptomTags">
+                                <span style="color: var(--gray-500);">Loading...</span>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <div class="button-container">
+                        <button class="btn btn-secondary" id="prevBtn">
+                            <i class="fas fa-arrow-left"></i> Previous
+                        </button>
+                        <button class="btn btn-primary" id="nextBtn" disabled>
+                            Next <i class="fas fa-arrow-right"></i>
+                        </button>
+                    </div>
+                </div>
+            </main>
+
+            <footer class="footer-section">
+                <div class="footer-links">
+                    <a href="#"><i class="fas fa-file-contract"></i> Terms of Use</a>
+                    <a href="#"><i class="fas fa-lock"></i> Privacy Policy</a>
+                    <a href="#"><i class="fas fa-universal-access"></i> Accessibility Statement</a>
+                </div>
+                <div class="copyright">
+                    <p>© 2026 Collins Medical Practice. All rights reserved. | AI-Assisted Symptom Analysis</p>
+                    <p style="margin-top: 6px;">Your information is securely encrypted and confidential</p>
+                </div>
+            </footer>
+        </div>
+    </div>
+
+    <div class="loading-overlay" id="loadingOverlay">
+        <div class="spinner"></div>
+    </div>
+    <script src="js/details.js"></script>
+</body>
+
+</html>

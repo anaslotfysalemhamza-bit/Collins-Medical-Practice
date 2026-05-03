@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <meta name="description" content="Collins Medical Practice - Personal Information with Digital Signature">
+    <meta name="theme-color" content="#0891b2">
+    <title>Collins Medical Practice | Personal Information & Signature</title>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="css/treatment.css">
+</head>
+
+<body>
+
+    <div class="app-wrapper">
+        <div class="main-container">
+
+            <header class="header-section">
+                <div class="brand-container">
+                    <div class="logo">
+                        <div class="logo-icon">
+                            <i class="fas fa-user-circle"></i>
+                        </div>
+                        <div class="logo-text">
+                            <h1>Collins Medical Practice</h1>
+                            <p><i class="fas fa-shield-alt"></i> Secure Patient Registration</p>
+                        </div>
+                    </div>
+                    <div class="privacy-badge">
+                        <i class="fas fa-lock"></i> GDPR Compliant | Encrypted Data
+                    </div>
+                </div>
+
+                <div class="progress-tracker">
+                    <div class="steps-container">
+                        <div class="step-item">
+                            <div class="step-circle completed"><span>1</span></div>
+                            <div class="step-label">Visit Type</div>
+                        </div>
+                        <div class="step-line filled"></div>
+                        <div class="step-item">
+                            <div class="step-circle completed"><span>2</span></div>
+                            <div class="step-label">Body Map</div>
+                        </div>
+                        <div class="step-line filled"></div>
+                        <div class="step-item">
+                            <div class="step-circle completed"><span>3</span></div>
+                            <div class="step-label">Symptoms</div>
+                        </div>
+                        <div class="step-line filled"></div>
+                        <div class="step-item">
+                            <div class="step-circle completed"><span>4</span></div>
+                            <div class="step-label">Emergency</div>
+                        </div>
+                        <div class="step-line filled"></div>
+                        <div class="step-item">
+                            <div class="step-circle completed"><span>5</span></div>
+                            <div class="step-label">Details</div>
+                        </div>
+                        <div class="step-line filled"></div>
+                        <div class="step-item">
+                            <div class="step-circle completed"><span>6</span></div>
+                            <div class="step-label">Treatment</div>
+                        </div>
+                        <div class="step-line filled"></div>
+                        <div class="step-item">
+                            <div class="step-circle active"><span>7</span></div>
+                            <div class="step-label">Personal</div>
+                        </div>
+                    </div>
+                    <div class="tracker-title">
+                        <i class="fas fa-address-card"></i> Step 7 of 7: Personal Information & Digital Signature
+                    </div>
+                </div>
+            </header>
+
+            <main class="content-section">
+                <div class="form-card animate-fadeUp">
+                    <div class="form-header">
+                        <h2>
+                            <i class="fas fa-id-card"></i>
+                            Fill in your personal information
+                        </h2>
+                        <p>Please provide accurate information so we can contact you regarding your appointment.</p>
+                    </div>
+
+                    <div class="form-body">
+
+                        <div class="form-group full-width">
+                            <label>
+                                <i class="fas fa-users"></i>
+                                <input type="checkbox" id="onBehalfCheckbox">
+                                I'm filling the form on behalf of another person OR I am a care home worker
+                            </label>
+                        </div>
+
+                        <div class="form-grid" id="personalForm">
+                            <div class="form-group">
+                                <label>First Name <span class="required-star">*</span></label>
+                                <input type="text" id="firstName" placeholder="Enter first name"
+                                    autocomplete="given-name">
+                                <div class="error-message" id="firstNameError">First name is required</div>
+                            </div>
+
+                            <div class="form-group">
+                                <label>Last Name <span class="required-star">*</span></label>
+                                <input type="text" id="lastName" placeholder="Enter last name"
+                                    autocomplete="family-name">
+                                <div class="error-message" id="lastNameError">Last name is required</div>
+                            </div>
+
+                            <div class="form-group">
+                                <label>Date of Birth <span class="required-star">*</span></label>
+                                <input type="date" id="dob">
+                                <div class="error-message" id="dobError">Valid date of birth is required (must be at
+                                    least 0 years old)</div>
+                            </div>
+
+                            <div class="form-group">
+                                <label>Phone Number (preferably mobile) <span class="required-star">*</span></label>
+                                <div class="phone-input-group">
+                                    <select id="countryCode" class="country-code">
+                                        <option value="+353">+353 (Ireland)</option>
+                                        <option value="+44">+44 (UK)</option>
+                                        <option value="+1">+1 (US/Canada)</option>
+                                        <option value="+61">+61 (Australia)</option>
+                                        <option value="+49">+49 (Germany)</option>
+                                        <option value="+33">+33 (France)</option>
+                                        <option value="+34">+34 (Spain)</option>
+                                        <option value="+39">+39 (Italy)</option>
+                                    </select>
+                                    <input type="tel" id="phoneNumber" class="phone-number" placeholder="86123456"
+                                        autocomplete="tel">
+                                </div>
+                                <div class="error-message" id="phoneError">Valid phone number is required (at least 7
+                                    digits)</div>
+                                <small style="color: var(--gray-500); font-size: 11px;">Example: 086123456 as
+                                    86123456</small>
+                            </div>
+
+                            <div class="form-group full-width">
+                                <label>Street Address <span class="required-star">*</span></label>
+                                <input type="text" id="address" placeholder="Enter street address"
+                                    autocomplete="address-line1">
+                                <div class="error-message" id="addressError">Street address is required</div>
+                            </div>
+
+                            <div class="form-group full-width">
+                                <label>Email <span class="optional-badge">Optional</span></label>
+                                <input type="email" id="email" placeholder="Enter email address" autocomplete="email">
+                                <div class="error-message" id="emailError">Please enter a valid email address</div>
+                            </div>
+
+                            <div class="form-group">
+                                <label>Landline <span class="optional-badge">Optional</span></label>
+                                <input type="tel" id="landline" placeholder="Enter landline number">
+                            </div>
+
+                            <div class="form-group">
+                                <label>Postal Code <span class="optional-badge">Optional</span></label>
+                                <input type="text" id="postalCode" placeholder="Enter postal code">
+                            </div>
+
+                            <div class="form-group">
+                                <label>Medical Card</label>
+                                <select id="medicalCard">
+                                    <option value="">Select one</option>
+                                    <option value="yes">Yes, I have a medical card</option>
+                                    <option value="no">No, I do not have a medical card</option>
+                                    <option value="applied">Applied, waiting for approval</option>
+                                </select>
+                            </div>
+                        </div>
+
+
+                        <div class="signature-section">
+                            <div class="signature-header">
+                                <h3><i class="fas fa-pen-fancy"></i> Digital Signature</h3>
+                                <div class="signature-buttons">
+                                    <button id="clearSignatureBtn"><i class="fas fa-trash-alt"></i> Clear</button>
+                                </div>
+                            </div>
+                            <div class="signature-pad-container">
+                                <canvas id="signatureCanvas" width="600" height="180"
+                                    style="width:100%; height:180px; max-width:100%;"></canvas>
+                            </div>
+                            <div class="signature-info">
+                                <i class="fas fa-fingerprint"></i> Sign using mouse or touch
+                                <div class="signature-status">
+                                    <span class="signed-badge" id="signedBadge"><i class="fas fa-check-circle"></i>
+                                        Signature complete</span>
+                                </div>
+                            </div>
+                            <p style="font-size: 11px; color: #6b7280; margin-top: 12px;">
+                                <i class="fas fa-info-circle"></i> By signing above, you confirm that the information
+                                provided is accurate and you consent to the processing of your data as outlined in our
+                                privacy policy.
+                            </p>
+                        </div>
+
+                        <div class="info-box">
+                            <i class="fas fa-clock"></i>
+                            <div class="info-box-content">
+                                <h4>Response Time Information</h4>
+                                <p>We aim to deal with all urgent requests and appointment requests submitted before 4
+                                    pm on the same working day and all other routine queries within 48 working hours.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="form-group full-width">
+                            <label>Please contact me via:</label>
+                            <div class="checkbox-group">
+                                <label class="checkbox-option">
+                                    <input type="checkbox" id="contactSms" value="sms" checked>
+                                    <span><i class="fas fa-sms"></i> SMS</span>
+                                </label>
+                                <label class="checkbox-option">
+                                    <input type="checkbox" id="contactEmail" value="email">
+                                    <span><i class="fas fa-envelope"></i> Email</span>
+                                </label>
+                                <label class="checkbox-option">
+                                    <input type="checkbox" id="contactPhone" value="phone" checked>
+                                    <span><i class="fas fa-phone"></i> Phone Call</span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <div class="consent-group">
+                            <label class="consent-checkbox">
+                                <input type="checkbox" id="consentCheckbox">
+                                <div class="consent-text">
+                                    <strong>Data Processing Consent *</strong><br>
+                                    By submitting this form, I confirm that I have read and understood the privacy
+                                    policy and consent to Collins Medical Practice processing my personal data for the
+                                    purpose of assessing my medical request and contacting me regarding my appointment.
+                                </div>
+                            </label>
+                        </div>
+
+                    </div>
+
+                    <div class="button-container">
+                        <button class="btn btn-secondary" id="prevBtn">
+                            <i class="fas fa-arrow-left"></i> Previous
+                        </button>
+                        <button class="btn btn-primary" id="submitBtn" disabled>
+                            Submit Request <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </div>
+                </div>
+            </main>
+
+            <footer class="footer-section">
+                <div class="footer-links">
+                    <a href="#"><i class="fas fa-file-contract"></i> Terms of Use</a>
+                    <a href="#"><i class="fas fa-lock"></i> Privacy Policy</a>
+                    <a href="#"><i class="fas fa-universal-access"></i> Accessibility Statement</a>
+                </div>
+                <div class="copyright">
+                    <p>© 2026 Collins Medical Practice. All rights reserved. | Secure Patient Registration System</p>
+                    <p style="margin-top: 6px;">Your data is encrypted and protected under GDPR regulations</p>
+                </div>
+            </footer>
+        </div>
+    </div>
+
+    <div class="loading-overlay" id="loadingOverlay">
+        <div class="spinner"></div>
+    </div>
+    <script src="treatment.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <meta name="description" content="Collins Medical Practice - Professional Medical Appointment System">
+    <meta name="theme-color" content="#0891b2">
+    <title>Collins Medical Practice | Select Visit Nature</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    
+</head>
+
+<body>
+
+    <div class="app-wrapper">
+        <div class="main-container">
+
+            <header class="header-section">
+                <div class="brand-container">
+                    <div class="logo">
+                        <div class="logo-icon"><i class="fas fa-hospital-user"></i></div>
+                        <div class="logo-text">
+                            <h1>Collins Medical Practice</h1>
+                            <p><i class="fas fa-map-marker-alt"></i> Cavan, Ireland | Excellence in Healthcare</p>
+                        </div>
+                    </div>
+                    <div class="status-badge">
+                        <i class="fas fa-circle" style="font-size: 10px; color: #10b981;"></i>
+                        Open for Online Registration
+                    </div>
+                </div>
+
+                <div class="progress-tracker">
+                    <div class="steps-container">
+                        <div class="step-item">
+                            <div class="step-circle active" id="step1Circle"><span>1</span></div>
+                            <div class="step-label">Visit Type</div>
+                        </div>
+                        <div class="step-line" id="line1"></div>
+                        <div class="step-item">
+                            <div class="step-circle" id="step2Circle"><span>2</span></div>
+                            <div class="step-label">Body Map</div>
+                        </div>
+                        <div class="step-line" id="line2"></div>
+                        <div class="step-item">
+                            <div class="step-circle" id="step3Circle"><span>3</span></div>
+                            <div class="step-label">Symptoms</div>
+                        </div>
+                        <div class="step-line" id="line3"></div>
+                        <div class="step-item">
+                            <div class="step-circle" id="step4Circle"><span>4</span></div>
+                            <div class="step-label">Emergency Check</div>
+                        </div>
+                        <div class="step-line" id="line4"></div>
+                        <div class="step-item">
+                            <div class="step-circle" id="step5Circle"><span>5</span></div>
+                            <div class="step-label">Details & Submit</div>
+                        </div>
+                    </div>
+                    <div class="tracker-title">
+                        <i class="fas fa-clipboard-list"></i> Step 1 of 5: Select the nature of your visit
+                    </div>
+                </div>
+            </header>
+
+            <main class="content-section">
+                <div class="main-card">
+                    <div class="card-header">
+                        <h2><i class="fas fa-stethoscope"></i> Select the nature of your visit</h2>
+                    </div>
+                    <div class="card-description">
+                        <i class="fas fa-info-circle" style="color: var(--primary-500); margin-right: 8px;"></i>
+                        This service is only available to patients registered with Collins Medical Practice.
+                        You do not need any login details. We aim to deal with all urgent requests and appointment
+                        requests submitted before 4 pm on the same working day and all other routine queries within 48
+                        working hours.
+                    </div>
+
+                    <div class="options-grid" id="optionsGrid">
+                        <div class="option-card" data-value="new_symptoms">
+                            <div class="option-icon"><i class="fas fa-notes-medical"></i></div>
+                            <div class="option-content">
+                                <div class="option-title">Appointment for NEW SYMPTOMS</div>
+                                <div class="option-subtitle">First time experiencing these symptoms</div>
+                            </div>
+                            <div class="radio-indicator"></div>
+                        </div>
+
+                        <div class="option-card" data-value="existing_symptoms">
+                            <div class="option-icon"><i class="fas fa-history"></i></div>
+                            <div class="option-content">
+                                <div class="option-title">Appointment for PRE-EXISTING SYMPTOMS</div>
+                                <div class="option-subtitle">Follow-up or recurring condition</div>
+                            </div>
+                            <div class="radio-indicator"></div>
+                        </div>
+
+                        <div class="option-card" data-value="covid_booster">
+                            <div class="option-icon"><i class="fas fa-syringe"></i></div>
+                            <div class="option-content">
+                                <div class="option-title">COVID Booster Vaccine Registration</div>
+                                <div class="option-subtitle">Schedule your booster dose</div>
+                            </div>
+                            <div class="radio-indicator"></div>
+                        </div>
+
+                        <div class="option-card" data-value="children_flu">
+                            <div class="option-icon"><i class="fas fa-child"></i></div>
+                            <div class="option-content">
+                                <div class="option-title">Children's Nasal Flu Vaccine</div>
+                                <div class="option-subtitle">Registration & consent for children</div>
+                            </div>
+                            <div class="radio-indicator"></div>
+                        </div>
+
+                        <div class="option-card" data-value="nurse_appointment">
+                            <div class="option-icon"><i class="fas fa-user-nurse"></i></div>
+                            <div class="option-content">
+                                <div class="option-title">Nurse Appointment Request</div>
+                                <div class="option-subtitle">Blood pressure, wound care, injections</div>
+                            </div>
+                            <div class="radio-indicator"></div>
+                        </div>
+
+                        <div class="option-card" data-value="flu_vaccine">
+                            <div class="option-icon"><i class="fas fa-shield-virus"></i></div>
+                            <div class="option-content">
+                                <div class="option-title">Flu Vaccine Registration</div>
+                                <div class="option-subtitle">Annual influenza vaccination</div>
+                            </div>
+                            <div class="radio-indicator"></div>
+                        </div>
+
+                        <div class="option-card" data-value="test_results">
+                            <div class="option-icon"><i class="fas fa-flask"></i></div>
+                            <div class="option-content">
+                                <div class="option-title">Test Results</div>
+                                <div class="option-subtitle">Blood tests, X-rays, scans follow-up</div>
+                            </div>
+                            <div class="radio-indicator"></div>
+                        </div>
+
+                        <div class="option-card" data-value="cancel_appointment">
+                            <div class="option-icon"><i class="fas fa-calendar-times"></i></div>
+                            <div class="option-content">
+                                <div class="option-title">Cancelling an Appointment</div>
+                                <div class="option-subtitle">Reschedule or cancel existing booking</div>
+                            </div>
+                            <div class="radio-indicator"></div>
+                        </div>
+
+                        <div class="option-card" data-value="self_care">
+                            <div class="option-icon"><i class="fas fa-heartbeat"></i></div>
+                            <div class="option-content">
+                                <div class="option-title">Self Care - NHS Health A-Z</div>
+                                <div class="option-subtitle">Health information & advice</div>
+                            </div>
+                            <div class="radio-indicator"></div>
+                        </div>
+
+                        <div class="option-card" data-value="work_certificate">
+                            <div class="option-icon"><i class="fas fa-briefcase"></i></div>
+                            <div class="option-content">
+                                <div class="option-title">Work & Social Welfare Certificate</div>
+                                <div class="option-subtitle">Medical certificates & forms</div>
+                            </div>
+                            <div class="radio-indicator"></div>
+                        </div>
+
+                        <div class="option-card" data-value="general_enquiries">
+                            <div class="option-icon"><i class="fas fa-envelope"></i></div>
+                            <div class="option-content">
+                                <div class="option-title">General Enquiries</div>
+                                <div class="option-subtitle">Administrative questions & feedback</div>
+                            </div>
+                            <div class="radio-indicator"></div>
+                        </div>
+                    </div>
+
+                    <div class="info-panels">
+                        <div class="info-box blue">
+                            <div class="info-icon"><i class="fas fa-clock"></i></div>
+                            <div class="info-content">
+                                <h4>Working Hours & Response Time</h4>
+                                <p>We aim to deal with all urgent requests and appointment requests submitted before 4
+                                    pm on the same working day. All other routine queries are handled within 48 working
+                                    hours. Our practice is open Monday-Friday, 8:30am - 5:30pm.</p>
+                            </div>
+                        </div>
+
+                        <div class="info-box orange">
+                            <div class="info-icon"><i class="fas fa-phone-alt"></i></div>
+                            <div class="info-content">
+                                <h4>Out of Hours Service</h4>
+                                <p>If your matter is urgent and outside working hours please contact NEDOC:</p>
+                                <div class="contact-number"><i class="fas fa-phone"></i> 1850 777 911</div>
+                            </div>
+                        </div>
+
+                        <div class="info-box red">
+                            <div class="info-icon"><i class="fas fa-ambulance"></i></div>
+                            <div class="info-content">
+                                <h4>⚠️ Emergency Situations</h4>
+                                <p>If severe or life-threatening, please attend A&E at Cavan Hospital immediately or
+                                    call:</p>
+                                <div class="contact-number"><i class="fas fa-exclamation-triangle"></i> 999</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="button-container">
+                        <button class="btn btn-secondary" id="prevBtn" disabled>
+                            <i class="fas fa-arrow-left"></i> Previous
+                        </button>
+                        <button class="btn btn-primary" id="nextBtn" disabled>
+                            Next <i class="fas fa-arrow-right"></i>
+                        </button>
+                    </div>
+                </div>
+            </main>
+
+            <footer class="footer-section">
+                <div class="footer-links">
+                    <a href="#"><i class="fas fa-file-contract"></i> Terms of Use</a>
+                    <a href="#"><i class="fas fa-lock"></i> Privacy Policy</a>
+                    <a href="#"><i class="fas fa-universal-access"></i> Accessibility Statement</a>
+                    <a href="#"><i class="fas fa-cookie-bite"></i> Cookie Policy</a>
+                </div>
+                <div class="copyright">
+                    <p>© 2026 Collins Medical Practice. All rights reserved. | Powered by Klinik Healthcare Solutions UK
+                        Ltd</p>
+                    <p style="margin-top: 8px; font-size: 11px;">Version 2.0 | Secure Online Booking System</p>
+                </div>
+            </footer>
+        </div>
+    </div>
+
+    <div class="loading-overlay" id="loadingOverlay">
+        <div class="spinner"></div>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

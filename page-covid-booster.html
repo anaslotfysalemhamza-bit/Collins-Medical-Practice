@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <meta name="description" content="Collins Medical Practice - COVID Booster Vaccine Registration">
+    <meta name="theme-color" content="#0891b2">
+    <title>Collins Medical Practice | COVID Booster Vaccine Registration</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="css/covid.css">
+</head>
+
+<body>
+    <div class="app-wrapper">
+        <div class="main-container">
+            <header class="header-section">
+                <div class="brand-container">
+                    <div class="logo">
+                        <div class="logo-icon"><i class="fas fa-syringe"></i></div>
+                        <div class="logo-text">
+                            <h1>Collins Medical Practice</h1>
+                            <p><i class="fas fa-shield-virus"></i> COVID-19 Vaccination Programme</p>
+                        </div>
+                    </div>
+                    <div class="vaccine-badge"><i class="fas fa-virus"></i> Booster Dose Registration</div>
+                </div>
+                <div class="page-title">
+                    <h2>COVID Booster Vaccine Registration</h2>
+                    <p>Please complete the registration form to schedule your COVID-19 booster vaccination</p>
+                </div>
+                <div class="progress-tracker">
+                    <div class="steps-container" id="stepsContainer">
+                        <div class="step-item">
+                            <div class="step-circle active" id="step1Circle"><span>1</span></div>
+                            <div class="step-label">Vaccine Info & Consent</div>
+                        </div>
+                        <div class="step-line" id="line1"></div>
+                        <div class="step-item">
+                            <div class="step-circle" id="step2Circle"><span>2</span></div>
+                            <div class="step-label">Medical Screening</div>
+                        </div>
+                        <div class="step-line" id="line2"></div>
+                        <div class="step-item">
+                            <div class="step-circle" id="step3Circle"><span>3</span></div>
+                            <div class="step-label">Personal Details</div>
+                        </div>
+                        <div class="step-line" id="line3"></div>
+                        <div class="step-item">
+                            <div class="step-circle" id="step4Circle"><span>4</span></div>
+                            <div class="step-label">Contact & Submit</div>
+                        </div>
+                    </div>
+                    <div class="tracker-title" id="trackerTitle"><i class="fas fa-info-circle"></i> Step 1 of 4: Vaccine
+                        Information & Consent</div>
+                </div>
+            </header>
+            <main class="content-section">
+                <div class="form-card animate-fadeUp">
+                    <div class="form-header">
+                        <h2><i class="fas fa-notes-medical"></i> COVID Booster Registration</h2>
+                        <p>Please complete all steps to register for your COVID-19 booster vaccine</p>
+                    </div>
+                    <div class="form-body" id="formBody"></div>
+                    <div class="button-container"><button class="btn btn-secondary" id="prevBtn" disabled><i
+                                class="fas fa-arrow-left"></i> Previous</button><button class="btn btn-primary"
+                            id="nextBtn">Next <i class="fas fa-arrow-right"></i></button></div>
+                </div>
+            </main>
+            <footer class="footer-section">
+                <div class="footer-links"><a href="#"><i class="fas fa-file-contract"></i> Terms of Use</a><a
+                        href="#"><i class="fas fa-lock"></i> Privacy Policy</a><a href="#"><i
+                            class="fas fa-universal-access"></i> Accessibility Statement</a><a href="#"><i
+                            class="fas fa-database"></i> GDPR Compliant</a></div>
+                <div class="copyright">
+                    <p>© 2026 Collins Medical Practice. All rights reserved. | COVID-19 Vaccination Programme</p>
+                    <p style="margin-top:6px;">© 2026 Klinik Healthcare Solutions UK Ltd | Secure Online Registration
+                    </p>
+                </div>
+            </footer>
+        </div>
+    </div>
+    <div class="loading-overlay" id="loadingOverlay">
+        <div class="spinner"></div>
+    </div>
+    <script src="js/covid.js"></script>
+</body>
+
+</html>

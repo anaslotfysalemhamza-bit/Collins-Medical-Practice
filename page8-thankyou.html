@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <meta name="description" content="Collins Medical Practice - Request Submitted Successfully">
+    <meta name="theme-color" content="#10b981">
+    <title>Collins Medical Practice | Request Submitted</title>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="css/thankyou.css">
+</head>
+
+<body>
+
+    <div class="app-wrapper">
+        <div class="main-container">
+
+            <header class="header-section">
+                <div class="brand-container">
+                    <div class="logo">
+                        <div class="logo-icon">
+                            <i class="fas fa-check-circle"></i>
+                        </div>
+                        <div class="logo-text">
+                            <h1>Collins Medical Practice</h1>
+                            <p><i class="fas fa-stethoscope"></i> Request Submitted Successfully</p>
+                        </div>
+                    </div>
+                    <div class="success-badge">
+                        <i class="fas fa-check-circle"></i> Confirmation Sent
+                    </div>
+                </div>
+            </header>
+
+            <main class="content-section">
+                <div class="success-card">
+
+                    <div class="success-header">
+                        <div class="success-icon">
+                            <i class="fas fa-check-circle"></i>
+                        </div>
+                        <h2>Thank You! Your request has been sent.</h2>
+                        <p>Your request has been sent to Collins Medical Practice. A member of our team will review your
+                            information shortly.</p>
+
+                        <div class="request-id-box" id="requestIdBox">
+                            <span><i class="fas fa-hashtag"></i> CONFIRMATION NUMBER</span>
+                            <strong id="requestId">CMP-XXXXXXXX</strong>
+                            <button id="copyIdBtn"
+                                style="background: none; border: none; color: var(--success); cursor: pointer; margin-top: 8px; font-size: 12px;">
+                                <i class="fas fa-copy"></i> Copy
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="info-section dataflow-box" style="margin: 0 32px 24px 32px;">
+                        <i class="fas fa-chart-line"></i>
+                        <div class="info-section-content">
+                            <h4><i class="fas fa-question-circle"></i> Where does my data go?</h4>
+                            <p><strong>Your request has been securely submitted to the Collins Medical Practice clinical
+                                    team.</strong> The data is:</p>
+                            <ul style="margin-top: 10px; margin-left: 20px; color: var(--gray-400); font-size: 13px;">
+                                <li>✅ <strong>Stored locally</strong> in your browser's localStorage (for your
+                                    reference)</li>
+                                <li>✅ <strong>Sent to Collins Medical Practice's secure server</strong> (simulated - in
+                                    production, this would be an API call)</li>
+                                <li>✅ <strong>Reviewed by our clinical team</strong> - A GP or nurse will assess your
+                                    symptoms</li>
+                                <li>✅ <strong>Added to our patient queue</strong> - You will be contacted via your
+                                    preferred method (SMS/Phone/Email)</li>
+                            </ul>
+                            <p style="margin-top: 10px;"><strong>Response time:</strong> Urgent requests before 4pm:
+                                same day | Routine queries: within 48 working hours</p>
+                        </div>
+                    </div>
+
+                    <div class="summary-section">
+                        <h3><i class="fas fa-clipboard-list"></i> Request Summary</h3>
+                        <div class="summary-grid" id="summaryGrid">
+
+                        </div>
+                    </div>
+
+                    <div class="info-section"
+                        style="background: rgba(239, 68, 68, 0.05); border: 1px solid rgba(239, 68, 68, 0.1); margin: 0 32px 24px 32px;">
+                        <i class="fas fa-exclamation-triangle" style="color: var(--warning);"></i>
+                        <div class="info-section-content">
+                            <h4>⚠️ Important! Emergency Contacts</h4>
+                            <p>Our primary means of contacting you is via SMS or phone call. If you provided your email
+                                address, you will receive an automatic confirmation.</p>
+                            <div class="contact-numbers">
+                                <span class="contact-number"><i class="fas fa-phone"></i> Emergency: 999</span>
+                                <span class="contact-number"><i class="fas fa-phone-alt"></i> NEDOC: 1850 777 911</span>
+                                <span class="contact-number"><i class="fas fa-hospital"></i> Cavan A&E: (049) 437
+                                    6000</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="feedback-section">
+                        <h4><i class="fas fa-star"></i> Rate your experience with our digital service</h4>
+                        <div class="stars" id="starsContainer">
+                            <i class="fas fa-star star" data-rating="1"></i>
+                            <i class="fas fa-star star" data-rating="2"></i>
+                            <i class="fas fa-star star" data-rating="3"></i>
+                            <i class="fas fa-star star" data-rating="4"></i>
+                            <i class="fas fa-star star" data-rating="5"></i>
+                        </div>
+                        <button class="btn btn-primary" id="feedbackBtn" style="margin: 0 auto;">
+                            <i class="fas fa-paper-plane"></i> Submit Feedback
+                        </button>
+                        <div class="feedback-message" id="feedbackMessage"></div>
+                    </div>
+
+                    <div class="button-group">
+                        <button class="btn btn-secondary" id="printBtn">
+                            <i class="fas fa-print"></i> Print Summary
+                        </button>
+                        <button class="btn btn-primary" id="exitBtn">
+                            <i class="fas fa-home"></i> Return to Homepage
+                        </button>
+                        <button class="btn btn-warning" id="downloadBtn">
+                            <i class="fas fa-download"></i> Download Request (JSON)
+                        </button>
+                    </div>
+
+                </div>
+            </main>
+
+            <footer class="footer-section">
+                <div class="footer-links">
+                    <a href="#"><i class="fas fa-file-contract"></i> Terms of Use</a>
+                    <a href="#"><i class="fas fa-lock"></i> Privacy Policy</a>
+                    <a href="#"><i class="fas fa-universal-access"></i> Accessibility Statement</a>
+                    <a href="#"><i class="fas fa-database"></i> Data Protection Policy</a>
+                </div>
+                <div class="copyright">
+                    <p>© 2026 Collins Medical Practice. All rights reserved. | GDPR Compliant | Secure Patient Portal
+                    </p>
+                    <p style="margin-top: 6px;">This is a simulated system. In production, data would be encrypted and
+                        sent to practice servers.</p>
+                </div>
+            </footer>
+        </div>
+    </div>
+    <script src="js/thankyou.js"></script>
+</body>
+
+</html>
